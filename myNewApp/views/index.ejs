@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" />
+    <link rel="stylesheet" href="/stylesheets/style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="brand__logo">ID</span>
+        <div>
+          <p class="brand__title"><%= title %></p>
+          <p class="brand__subtitle">Diseño de interfaces</p>
+        </div>
+      </div>
+      <nav class="site-nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#beneficios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main class="hero" id="inicio">
+      <section class="hero-card">
+        <div class="hero-card__column hero-card__column--text">
+          <p class="eyebrow">Bienvenido</p>
+          <h1>Accede a tu espacio personalizado</h1>
+          <p>
+            Descubre todas las funcionalidades que tenemos preparadas para ti. Únete a nuestra comunidad y empieza a disfrutar de una experiencia única. Accede a tu cuenta o regístrate en segundos para comenzar tu aventura con nosotros 
+          </p>
+          <ul>
+            <li>Gestión segura y rápida</li>
+            <li>Información siempre actualizada</li>
+            <li>Soporte personalizado</li>
+          </ul>
+        </div>
+        <div class="hero-card__column hero-card__column--actions">
+          <article class="cta-option is-active" data-form="login" role="button" tabindex="0">
+            <div class="cta-option__header">
+              <p class="eyebrow">Ya estoy registrado</p>
+              <h2>Ingresar a mi cuenta</h2>
+            </div>
+            <form class="cta-form" data-form="login">
+              <label>
+                Correo electrónico
+                <input type="email" placeholder="nombre@correo.com" required />
+              </label>
+              <label>
+                Contraseña
+                <input type="password" placeholder="********" required />
+              </label>
+              <button type="submit">Entrar</button>
+            </form>
+          </article>
+
+          <article class="cta-option" data-form="register" role="button" tabindex="0">
+            <div class="cta-option__header">
+              <p class="eyebrow">No estoy registrado aún</p>
+              <h2>Crear una nueva cuenta</h2>
+            </div>
+            <form class="cta-form" data-form="register">
+              <label>
+                Nombre completo
+                <input type="text" placeholder="Nombre y apellidos" required />
+              </label>
+              <label>
+                Correo electrónico
+                <input type="email" placeholder="nombre@correo.com" required />
+              </label>
+              <label>
+                Crear contraseña
+                <input type="password" placeholder="********" required />
+              </label>
+              <button type="submit">Registrarme</button>
+            </form>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <section class="info-section" id="beneficios">
+      <h3>Beneficios de nuestra plataforma</h3>
+      <p>Acceso inmediato, comunicación directa con el equipo y novedades en tiempo real.</p>
+    </section>
+
+    <footer class="site-footer" id="contacto">
+      <p>Desarrollado por Esteban Molina Ruiz · 2025</p>
+    </footer>
+
+    <script src="/javascripts/main.js"></script>
+  </body>
+</html>
